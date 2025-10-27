@@ -2,8 +2,6 @@
 
 ##  Objective
 This project aims to create a small Node.js application using Express, and then containerize it using Docker.
-##  Project Structure
-![e0](./images/e0.png)
 ## File Contents
 
 ###  package.json
@@ -91,13 +89,13 @@ CMD ["node", "server.js"]
 
 - Open in browser or Postman:
 
-http://localhost:3000
+- http://localhost:3000
 ![e3](./images/e3.png)
-http://localhost:3000/api/health
+- http://localhost:3000/api/health
 ![e4](./images/e4.png)
-http://localhost:3000/api/info
+- http://localhost:3000/api/info
 ![e5](./images/e5.png)
-http://localhost:3000/api/time
+- http://localhost:3000/api/time
 ![e6](./images/e6.png)
 
 ### Build the optimized version (v2)
